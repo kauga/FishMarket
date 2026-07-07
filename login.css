@@ -1,0 +1,119 @@
+:root {
+  --primary-blue: #0f2c59;
+  --secondary-teal: #4f709c;
+  --accent-coral: #ff6b6b;
+  --bg-light: #f8f9fa;
+  --text-dark: #212529;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.primary-heading {
+    font-size: 30px;
+    text-align: center;
+    color: var(--text-dark);
+}
+
+.auth-container {
+  background: #ffffff;
+  transform: translateX(60%);
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  margin: 2rem 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-top: 6px solid var(--primary-blue);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h2 {
+  color: var(--primary-blue);
+  margin: 0 0 5px 0;
+  font-size: 28px;
+}
+
+.auth-header p {
+  color: var(--secondary-teal);
+  margin: 0;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--primary-blue);
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--secondary-teal);
+  outline: none;
+}
+
+.btn-auth {
+  background-color: var(--accent-coral);
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.btn-auth:hover {
+  background-color: #e05656;
+}
+
+.toggle-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.toggle-link a {
+  color: var(--secondary-teal);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.toggle-link a:hover {
+    color: var(--accent-coral);
+  text-decoration: underline;
+}
+
+/* Utility class to hide/show forms via JS or separate routing */
+.hidden {
+  display: none;
+}

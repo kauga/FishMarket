@@ -1,0 +1,173 @@
+:root {
+  --primary-blue: #0f2c59;
+  --secondary-teal: #4f709c;
+  --accent-coral: #ff6b6b;
+  --bg-light: #f8f9fa;
+  --text-dark: #212529;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  padding: 0;
+}
+
+.navbar {
+  background-color: var(--primary-blue);
+  color: white;
+  height: 5rem;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 15px;
+  border-radius: 4px;
+}
+.navbar a:hover {
+  background: var(--accent-coral);
+}
+
+.market-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.market-header {
+  margin-bottom: 30px;
+  border-bottom: 2px solid var(--accent-coral);
+  padding-bottom: 10px;
+}
+
+.market-header h2 {
+  color: var(--primary-blue);
+  margin: 0;
+}
+
+/* CSS Responsive Grid */
+.fish-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.fish-card {
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s;
+}
+
+.fish-card:hover {
+  transform: translateY(-5px);
+  border-bottom: solid 6px var(--primary-blue);
+}
+
+.fish-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+.fish-info {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.fish-name {
+  font-size: 20px;
+  color: var(--primary-blue);
+  margin: 0 0 10px 0;
+}
+
+.fish-desc {
+  font-size: 14px;
+  color: #666666;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.fish-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  background: #f1f4f9;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.fish-price {
+  font-weight: bold;
+  color: var(--accent-coral);
+}
+.fish-stock {
+  font-size: 13px;
+  color: var(--secondary-teal);
+  font-weight: 600;
+}
+
+.purchase-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.input-weight {
+  width: 75px;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.btn-buy {
+  flex-grow: 1;
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  padding: 9px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-buy:hover {
+  background-color: var(--accent-coral);
+}
+
+.no-items {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 50px;
+  color: #666666;
+}

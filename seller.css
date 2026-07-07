@@ -1,0 +1,79 @@
+:root {
+  --primary-blue: #0f2c59;
+  --secondary-teal: #4f709c;
+  --accent-coral: #ff6b6b;
+  --bg-light: #f8f9fa;
+  --text-dark: #212529;
+}
+
+body {
+  background-color: var(--bg-light);
+}
+
+.primary-heading {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary-blue);
+}
+
+.form-container {
+  margin: 1.5rem 0;
+  transform: translateX(55%);
+  max-width: 600px;
+  height: 440px;
+  padding: 1.5rem 0;
+  background-color: var(--bg-light);
+  border: solid 1px var(--accent-coral);
+  border-radius: 6px;
+}
+
+.heading-one {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: 22px;
+  text-align: center;
+  color: var(--secondary-teal);
+}
+
+.form-group {
+  display: grid;
+  grid-template-columns: 0.3fr 0.6fr;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+label {
+  font-family: Arial;
+  text-transform: capitalize;
+  color: var(--secondary-teal);
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.normalWidth {
+  height: 34px;
+  border-radius: 4px;
+  border: 0.1px solid var(--secondary-teal);
+  padding: 0 8px;
+}
+
+.btn-submit {
+  text-align: center;
+  background-color: var(--secondary-teal);
+  width: 90%;
+  border-radius: 6px;
+  border: none;
+  color: var(--bg-light);
+  margin-top: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  height: 40px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: var(--accent-coral);
+  border: solid 1px #fff;
+}
